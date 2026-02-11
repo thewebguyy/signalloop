@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/src/javascript.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SignalLoop | Decode Hiring Signals</title>
+    <meta name="description" content="Turn job descriptions into clear hiring signals and align your experience for maximum interview conversion." />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                </div>
+                SignalLoop
+            </div>
+            <h1>Decode hiring signals.</h1>
+            <p class="subtitle">A diagnostic tool to align your real experience with what hiring managers are actually scanning for.</p>
+        </header>
+
+        <main class="flow-container">
+            <!-- Step 1: Job Description Input -->
+            <section id="step-jd" class="step-card active">
+                <label for="jd-input">Paste Job Description</label>
+                <textarea id="jd-input" placeholder="Paste the full job description here..."></textarea>
+                <div class="button-group">
+                    <button id="analyze-jd-btn" class="primary">Analyze Job Signals</button>
+                </div>
+            </section>
+
+            <!-- Loading State -->
+            <div id="loading" class="loading-overlay">
+                <div class="spinner"></div>
+                <p id="loading-text">Extracting hiring signals...</p>
+            </div>
+
+            <!-- Step 2: JD Results -->
+            <section id="step-jd-results" class="step-card">
+                <div class="signals-grid" id="signals-display">
+                    <!-- Populated by JS -->
+                </div>
+                <div class="button-group">
+                    <button id="back-to-jd-btn" class="secondary">Edit JD</button>
+                    <button id="proceed-to-resume-btn" class="primary">Map my Resume</button>
+                </div>
+            </section>
+
+            <!-- Step 3: Resume Input -->
+            <section id="step-resume" class="step-card">
+                <label for="resume-input">Paste Your Resume</label>
+                <textarea id="resume-input" placeholder="Paste your current resume text here..."></textarea>
+                <div class="button-group">
+                    <button id="back-to-results-btn" class="secondary">Back</button>
+                    <button id="analyze-resume-btn" class="primary">Map Alignment</button>
+                </div>
+            </section>
+
+            <!-- Step 4: Alignment Results -->
+            <section id="step-alignment" class="step-card">
+                <div id="alignment-display">
+                    <!-- Populated by JS -->
+                </div>
+                <div class="button-group">
+                    <button id="restart-btn" class="secondary">New Analysis</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2024 SignalLoop. Focused. Rational. Grounded.
+        </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
